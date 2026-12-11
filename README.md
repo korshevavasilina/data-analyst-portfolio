@@ -43,3 +43,7 @@ AdventureWorks — схема «звезда»:
 - `powerbi/` — интерактивный дашборд
 - `images/` — скриншоты
 - `insights.md` — расширенные выводы
+
+## Контакты
+- GitHub: [korshevavasilina](https://github.com/korshevavasilina)
+- Kaggle: [kimgunage](https://www.kaggle.com/kimgunage)
